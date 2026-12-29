@@ -132894,5 +132894,26 @@
     "icone": "04n",
     "lever_soleil": "08:05:49",
     "coucher_soleil": "16:25:24"
+  },
+  {
+    "date": "29/12/2026 22:40:55",
+    "timestamp": "2026-12-29T22:40:55.128Z",
+    "temperature": 9.8,
+    "ressenti": 7,
+    "temp_min": 9.8,
+    "temp_max": 9.8,
+    "humidite": 93,
+    "pression": 1017,
+    "visibilite": 9653,
+    "vent_vitesse": 6.1,
+    "vent_direction_deg": 225,
+    "vent_direction": "SW",
+    "vent_rafales": 10.9,
+    "nuages": 100,
+    "meteo_principale": "Rain",
+    "description": "légère pluie",
+    "icone": "10n",
+    "lever_soleil": "08:05:49",
+    "coucher_soleil": "16:25:24"
   }
 ]
