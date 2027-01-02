@@ -133146,5 +133146,26 @@
     "icone": "03n",
     "lever_soleil": "08:05:57",
     "coucher_soleil": "16:29:00"
+  },
+  {
+    "date": "02/01/2027 09:00:01",
+    "timestamp": "2027-01-02T09:00:01.739Z",
+    "temperature": 6.4,
+    "ressenti": 3.9,
+    "temp_min": 2.4,
+    "temp_max": 6.4,
+    "humidite": 89,
+    "pression": 1003,
+    "visibilite": 9746,
+    "vent_vitesse": 3.4,
+    "vent_direction_deg": 279,
+    "vent_direction": "W",
+    "vent_rafales": 6.3,
+    "nuages": 91,
+    "meteo_principale": "Clouds",
+    "description": "couvert",
+    "icone": "04d",
+    "lever_soleil": "08:05:57",
+    "coucher_soleil": "16:29:00"
   }
 ]
